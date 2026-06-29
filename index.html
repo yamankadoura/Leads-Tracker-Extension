@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leads Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="extension-container">
+        <header>
+            <h1>📌 Leads Tracker</h1>
+        </header>
+
+        <main>
+            <input type="text" id="input-el" placeholder="Paste a URL or type a note here..." aria-label="Lead Input">
+            
+            <div class="button-grid">
+                <button id="input-btn" class="btn-primary">Save Input</button>
+                <button id="savetab-btn" class="btn-secondary">Save Tab</button>
+                <button id="clear-btn" class="btn-warning">Undo Last</button>
+                <button id="deleteall-btn" class="btn-danger">Delete All</button>
+            </div>
+
+            <ul id="ul-el">
+                </ul>
+        </main>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
