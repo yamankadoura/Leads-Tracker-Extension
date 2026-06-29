@@ -37,7 +37,7 @@ Because this is a browser extension, it cannot be hosted on a standard website. 
 
 1. **Clone the repository:**
   ```bash
-   git clone [https://github.com/yamankadoura/Leads-Tracker-Extension.git](https://github.com/yamankadoura/Leads-Tracker-Extension.git)
+   git clone https://github.com/yamankadoura/Leads-Tracker-Extension.git
   ```
 2. **Open Google Chrome and navigate to chrome://extensions/.**
 
